@@ -1,0 +1,144 @@
+{
+  "observations": [
+    {
+      "kind": "console",
+      "msg": "error: Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "kind": "console",
+      "msg": "error: Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "1.1 fresh-registration: 2 observations, 2 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "home: bell icon present=true"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "1.2 home-as-empty-user: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "wardrobe empty state shown"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.1 wardrobe-empty: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.2 add-clothing-manual: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "after submit, URL=http://127.0.0.1:5173/wardrobe/add"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.3 add-first-item-TOP: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.4 wardrobe-with-1-item: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "add bottom, URL=http://127.0.0.1:5173/wardrobe/add"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.5 add-bottom: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "add shoe, URL=http://127.0.0.1:5173/wardrobe/add"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.5 add-shoe: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.6 wardrobe-filter: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "no clothing card / edit link found"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "2.7 edit-clothing: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "outfit item-picker found 0 items"
+    },
+    {
+      "kind": "observation",
+      "msg": "after outfit create, URL=http://127.0.0.1:5173/outfits/new"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "3.1 outfit-create: 2 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "3.2 outfit-list: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "no outfit edit link"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "3.3 outfit-edit: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "4.1 wear-today: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "4.2 wear-history: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "5.1 recommend: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "6.1 plaza-empty-for-test-user: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "7.1 inbox: 0 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "weather-alert toggle: false -> true"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "8.1 account: 1 observations, 0 net errors"
+    },
+    {
+      "kind": "observation",
+      "msg": "unknown route goes to: http://127.0.0.1:5173/"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "9.1 unknown-route: 1 observations, 0 net errors"
+    }
+  ],
+  "consoleErrors": [
+    "[error] Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "[error] Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "netErrors": [
+    "401 GET http://127.0.0.1:5173/api/auth/me",
+    "401 GET http://127.0.0.1:5173/api/auth/me"
+  ]
+}

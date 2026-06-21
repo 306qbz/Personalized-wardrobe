@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>录入衣物 — A · Photo-First</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="data.js"></script>
+  <style>
+    body { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    /* The "THROWAWAY" stamp — not in the design, just so the user knows */
+    .prototype-watermark {
+      position: fixed; top: 8px; right: 8px;
+      font-size: 10px; letter-spacing: 0.1em;
+      color: #a1a1aa; font-family: ui-monospace, monospace;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="bg-zinc-50 min-h-screen">
+  <div class="prototype-watermark">PROTOTYPE — A</div>
+
+  <!-- Phone frame, centred. Mocks a 390x844 viewport. -->
+  <div class="mx-auto my-6 w-[390px] h-[844px] bg-white rounded-[36px] shadow-2xl
+              border border-zinc-200 overflow-hidden flex flex-col">
+    <!-- Status bar -->
+    <div class="h-11 flex items-center justify-between px-6 text-[13px] font-medium text-zinc-700">
+      <span>9:41</span>
+      <span>●●●</span>
+    </div>
+    <!-- App header -->
+    <div class="px-5 pt-2 pb-3 flex items-center gap-3">
+      <button class="text-zinc-500 text-sm">取消</button>
+      <h1 class="text-base font-semibold flex-1 text-center">录入衣物</h1>
+      <span class="w-10"></span>
+    </div>
+
+    <!-- Photo dominates — 60% of the frame -->
+    <div class="px-5 mt-2">
+      <div class="aspect-[3/4] w-full rounded-2xl overflow-hidden bg-zinc-100 ring-1 ring-zinc-200"
+           id="photo-slot"></div>
+    </div>
+
+    <!-- CV chips, minimal -->
+    <div class="px-5 mt-4">
+      <div class="flex items-center gap-2 mb-2">
+        <span class="text-[10px] tracking-widest font-mono text-amber-600">AI 建议</span>
+        <span class="text-[10px] text-zinc-400">点击任一 chip 修正</span>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button class="px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 text-sm
+                       border border-amber-200">上装</button>
+        <button class="px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 text-sm
+                       border border-amber-200">主色:白</button>
+        <button class="px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 text-sm
+                       border border-amber-200">春·夏</button>
+        <button class="px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 text-sm
+                       border border-amber-200">薄</button>
+        <button class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-700 text-sm
+                       border border-zinc-200">+ tag</button>
+      </div>
+    </div>
+
+    <!-- Spacer pushes actions to bottom -->
+    <div class="flex-1"></div>
+
+    <!-- Actions -->
+    <div class="px-5 pb-6 pt-3 flex gap-3">
+      <button class="flex-1 py-3.5 rounded-2xl border border-zinc-300 text-zinc-700
+                     font-medium text-sm">重新拍照</button>
+      <button class="flex-1 py-3.5 rounded-2xl bg-zinc-900 text-white font-medium text-sm">
+        确认录入
+      </button>
+    </div>
+  </div>
+
+  <!-- One-line "why this variant" — for the user flipping between A/B/C -->
+  <p class="text-center text-xs text-zinc-500 -mt-2 mb-6 max-w-md mx-auto px-4">
+    <span class="font-semibold text-zinc-700">A · Photo-First</span> —
+    相信用户主要想"看看拍得怎么样",元数据只是确认动作。
+  </p>
+
+  <script src="switcher.js"></script>
+  <script>
+    document.getElementById("photo-slot").innerHTML = window.PROTOTYPE_DATA.photoSvg;
+  </script>
+</body>
+</html>

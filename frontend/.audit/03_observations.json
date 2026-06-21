@@ -1,0 +1,226 @@
+{
+  "observations": [
+    {
+      "kind": "observation",
+      "msg": "landed at http://127.0.0.1:5173/"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "login: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "home text length=217, contains \"推荐\"? true, contains \"今天\"? true"
+    },
+    {
+      "kind": "observation",
+      "msg": "bell present, has unread badge? true"
+    },
+    {
+      "kind": "observation",
+      "msg": "nav links: [{\"text\":\"👕衣橱\",\"href\":\"/wardrobe\"},{\"text\":\"👔搭配\",\"href\":\"/outfits\"},{\"text\":\"🎯推荐\",\"href\":\"/recommend\"},{\"text\":\"👤我\",\"href\":\"/account\"}]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "home: 3 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "inbox text first 200 chars: 9:41\n●●●\n‹ 返回\n消息中心\n\n今天比上次热 9°C,可以减件衣服。\n\n18°C → 27°C ·2026/6/20 07:30:00\n\n标记已读\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "observation",
+      "msg": "推荐 buttons in inbox: 0"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "inbox: 2 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "alert→recommend URL=http://127.0.0.1:5173/recommend"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "alert-to-recommend: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "wardrobe item detail links: 0"
+    },
+    {
+      "kind": "observation",
+      "msg": "filter buttons: [\"删除\",\"删除\",\"删除\",\"删除\",\"删除\",\"删除\",\"删除\",\"删除\",\"+\"]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "wardrobe-browse: 2 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "clicked item: /wardrobe/90b45ae4-6890-4f39-acd4-e32ea000cf9b/edit, landed at http://127.0.0.1:5173/wardrobe/90b45ae4-6890-4f39-acd4-e32ea000cf9b/edit"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "item-edit: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "outfit links: [{\"href\":\"/outfits/1c5ce306-5c4c-40c6-a376-9be1e6cf2ece/edit\",\"text\":\"周末逛街休闲夏\"},{\"href\":\"/outfits/9068eee5-e9c6-417e-8205-b7dc43c24555/edit\",\"text\":\"日常上课上班夏\"},{\"href\":\"/outfits/new\",\"text\":\"+\"}]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "outfit-list: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "outfit edit href=/outfits/1c5ce306-5c4c-40c6-a376-9be1e6cf2ece/edit, url=http://127.0.0.1:5173/outfits/1c5ce306-5c4c-40c6-a376-9be1e6cf2ece/edit"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "outfit-edit: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "outfit new buttons: [\"取消\",\"上班\",\"休闲\",\"正式\",\"运动\",\"约会\",\"+\",\"春\",\"夏\",\"秋\",\"冬\",\"外套\",\"鞋\",\"鞋\",\"下装\"]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "outfit-create: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "wear-today text first 200: 9:41\n●●●\n取消\n今天穿了\n历史\n日期\n从搭配选\n\n周末逛街\n\n休闲 · 3 件 · 已穿 1 次\n\n日常上课\n\n上班 · 4 件\n\n+ 从衣橱选 1 件 → 创建单件搭配\n取消\n标记今天穿了\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "observation",
+      "msg": "wear-today buttons: [\"取消\",\"周末逛街休闲 · 3 件  · 已穿 1 次\",\"日常上课上班 · 4 件\",\"+ 从衣橱选 1 件 → 创建单件搭配\",\"取消\",\"标记今天穿了\"]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "wear-today: 2 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "wear-history text first 200: 9:41\n●●●\n穿着历史\n今天穿了\n返回\n日历\n列表\n‹\n2026年6月\n›\n日\n一\n二\n三\n四\n五\n六\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "observation",
+      "msg": "switched to list tab"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "wear-history: 2 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "recommend text first 200: 9:41\n●●●\n返回\n今天穿什么\n\n场合\n\n上班\n休闲\n正式\n运动\n约会\n\n天气\n\n📍\n使用我的位置\n热\n暖\n适中\n冷\n严寒\n\n季节\n\n春\n夏\n秋\n冬\n日期\n推荐\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "observation",
+      "msg": "recommend submit btn: \"推荐\" disabled=false"
+    },
+    {
+      "kind": "observation",
+      "msg": "result text first 200: 9:41\n●●●\n返回\n今天穿什么\n\n场合\n\n上班\n休闲\n正式\n运动\n约会\n\n天气\n\n📍\n使用我的位置\n热\n暖\n适中\n冷\n严寒\n\n季节\n\n春\n夏\n秋\n冬\n日期\n推荐\n天气: 适中\n手动\n夏\n\n衣橱里的衣物偏薄,在 适中 天气下不适合推荐。\n\n试试把天气改成 热 或 暖 ,也可以 加件外套。\n\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "recommend: 3 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "plaza text first 200: 9:41\n●●●\n‹ 返回\n灵感广场\n最新\n最多复制\n全部\n上班\n休闲\n正式\n运动\n约会\n全部\n春\n夏\n秋\n冬\n?\n\n日常上课 B\n\n上课\n夏\n被复制 0 次\n今天\n\n日常上课 A\n\n上课\n夏\n被复制 0 次\n今天\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "observation",
+      "msg": "plaza outfit links: [{\"href\":\"/plaza/c0bb9259-c141-4bd2-bc3a-e02bcf10dd17\",\"text\":\"? 日常上课 B上课夏 被复制 0 次 今天\"},{\"href\":\"/plaza/bbc2bfa3-f83a-420c-9bca-cf4b3d682fc1\",\"text\":\"日常上课 A上课夏 被复制 0 次 今天\"}]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "plaza: 2 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "account text first 300: 9:41\n●●●\n‹ 返回\n账号\n\n邮箱\n\ntester@example.com\n\n天气突变提醒\n\n降温或升温 ≥ 8°C 时,在消息中心提醒你。\n\n退出登录\n👕\n衣橱\n👔\n搭配\n🎯\n推荐\n👤\n我"
+    },
+    {
+      "kind": "observation",
+      "msg": "weather-alert toggle: false -> true"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "account: 2 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "404 lands at: http://127.0.0.1:5173/"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "404: 1 obs, 0 net err"
+    },
+    {
+      "kind": "observation",
+      "msg": "mobile nav: [{\"text\":\"👕衣橱\",\"href\":\"/wardrobe\"},{\"text\":\"👔搭配\",\"href\":\"/outfits\"},{\"text\":\"🎯推荐\",\"href\":\"/recommend\"},{\"text\":\"👤我\",\"href\":\"/account\"}]"
+    },
+    {
+      "kind": "step-summary",
+      "msg": "mobile-nav: 1 obs, 0 net err"
+    }
+  ],
+  "consoleErrors": [],
+  "netErrors": [],
+  "allRequests": [
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/21488b92959445efa00eb79872ded89e.png",
+    "304 GET http://127.0.0.1:5173/src/api/client.ts",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/clothing-items?status=confirmed",
+    "200 GET http://127.0.0.1:5173/api/outfits",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/ed3a9a644e0648c38cc41701945befe2.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/43fae6170a9645e4856538a9d30976b1.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/96df90f095464ea9a478b85d299969a6.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/21488b92959445efa00eb79872ded89e.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/c040e5b79aab4dd59960f9b4b73d0778.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/ecfa5cf1a20c48a1addda5da85b023a4.png",
+    "304 GET http://127.0.0.1:5173/src/api/client.ts",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/wear-records",
+    "200 GET http://127.0.0.1:5173/api/wear-records/calendar?month=2026-06",
+    "200 GET http://127.0.0.1:5173/api/outfits/occasions",
+    "200 GET http://127.0.0.1:5173/api/clothing-items?status=confirmed",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/ed3a9a644e0648c38cc41701945befe2.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/43fae6170a9645e4856538a9d30976b1.png",
+    "200 GET http://localhost:8000/uploads/b9bc6769-6ca7-4684-b9eb-f79527879ef6/96df90f095464ea9a478b85d299969a6.png",
+    "304 GET http://127.0.0.1:5173/src/api/client.ts",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/outfits/occasions",
+    "200 GET http://127.0.0.1:5173/api/clothing-items?status=confirmed",
+    "200 GET http://127.0.0.1:5173/api/auth/csrf",
+    "200 POST http://127.0.0.1:5173/api/recommendations",
+    "304 GET http://127.0.0.1:5173/src/api/client.ts",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/plaza?page=1&page_size=20",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/8e063e2e002746e4a06921c1b7cad04f.png",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/371f255423c1447f9e4db767a873cccc.png",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/893602a563d94062a4358b3e4cf7cb26.png",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/806f17eface94a69b337cdd9ff14c136.png",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/a36934557d1847dcbbe31d443bb2c5ab.png",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/95d3c3e45f484ce89bff12afe64370d5.png",
+    "200 GET http://localhost:8000/uploads/f6a99981-fecf-4e27-9a1b-f3c99f159dcc/dd16ff41fd804513b4a5e83491de2a1d.png",
+    "304 GET http://127.0.0.1:5173/src/api/client.ts",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/csrf",
+    "200 PATCH http://127.0.0.1:5173/api/me/settings",
+    "304 GET http://127.0.0.1:5173/src/api/client.ts",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/auth/me",
+    "200 GET http://127.0.0.1:5173/api/me/inbox",
+    "200 GET http://127.0.0.1:5173/api/clothing-items?status=confirmed"
+  ]
+}

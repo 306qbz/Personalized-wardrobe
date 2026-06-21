@@ -1,0 +1,144 @@
+# ============================================
+# Personalized Wardrobe — .gitignore
+# ============================================
+
+# ---------- Python (backend) ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.ENV/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+htmlcov/
+*.cover
+.hypothesis/
+.tox/
+
+# mypy / ruff
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints
+
+# ---------- Node (frontend) ----------
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Vite cache
+.vite/
+
+# ---------- SQLite / Database ----------
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/wardrobe.db
+backend/wardrobe.db-journal
+backend/uploads/
+
+# ---------- Uploads (user-generated content) ----------
+# Backend stores uploaded clothing images at backend/uploads/<user_id>/
+# (see backend/app/storage.py). These are runtime artefacts, not source.
+uploads/
+backend/uploads/
+**/uploads/
+
+# ---------- Environment / secrets ----------
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+*.pem
+*.key
+secrets/
+
+# ---------- Editor / OS ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Logs ----------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ---------- Test artefacts ----------
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+playwright/.last-run.json
+blob-report/
+
+# Vitest coverage
+coverage/
+
+# ---------- Local issue tracker ----------
+# Per docs/agents/issue-tracker.md, the issue tracker is local
+# markdown under .scratch/<feature>/. Kept out of the public repo.
+.scratch/
+
+# ---------- Claude / agent scratch ----------
+.claude/
+.mcp_config*
+
+# ---------- Misc ----------
+*.tsbuildinfo
+*.local
+
+# Frontend dist (built artefacts)
+frontend/dist/
+frontend/.vite/
+
+# Python type stubs cache
+.typestubs/
